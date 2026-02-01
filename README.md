@@ -1,1 +1,0 @@
-# pings-seja-bot
